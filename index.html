@@ -17,8 +17,7 @@ h1{font-size:clamp(3.6rem,8vw,7rem);line-height:.9;text-align:center;color:#6b34
 .left{padding-top:14px}.polaroid{background:#fff9ff;padding:14px 14px 48px;box-shadow:0 8px 18px var(--shadow);transform:rotate(-6deg);position:relative;margin:18px 12px 26px}
 .photo-area{height:280px;background:linear-gradient(135deg,#d4c2df,#a88bb8);display:flex;align-items:center;justify-content:center;overflow:hidden;color:#573a63;text-align:center;padding:12px}
 .photo-area img{width:100%;height:100%;object-fit:cover;display:none}.photo-area.has-image img{display:block}.photo-area.has-image .placeholder{display:none}
-.placeholder{font-size:1.05rem}.upload{display:inline-block;margin-top:10px;padding:7px 12px;background:#eee0f5;border:1px solid #c7a9d8;border-radius:18px;font:inherit;font-size:.85rem;cursor:pointer}
-input[type=file]{display:none}.scribble{font-size:clamp(1.4rem,2.5vw,2.3rem);text-align:center;transform:rotate(-5deg);margin:10px 0 26px}
+.placeholder{font-size:1.05rem}.scribble{font-size:clamp(1.4rem,2.5vw,2.3rem);text-align:center;transform:rotate(-5deg);margin:10px 0 26px}
 .center{min-width:0}.timer-paper{background:linear-gradient(135deg,#e8d0f0,#dcbde9);padding:24px 14px 26px;text-align:center;clip-path:polygon(2% 3%,5% 1%,9% 3%,14% 1%,20% 3%,26% 1%,33% 3%,40% 1%,47% 3%,54% 1%,61% 3%,68% 1%,75% 3%,82% 1%,89% 3%,96% 1%,99% 4%,98% 95%,94% 98%,88% 96%,81% 99%,74% 96%,67% 99%,60% 96%,53% 99%,46% 96%,39% 99%,32% 96%,25% 99%,18% 96%,11% 99%,5% 96%,1% 98%);box-shadow:0 8px 14px var(--shadow)}
 .timer-label{font-size:clamp(1.2rem,2.2vw,2rem);margin:0 0 10px}.digits{display:flex;justify-content:center;gap:clamp(8px,2vw,28px);flex-wrap:wrap;color:#55265f;font-family:Arial,sans-serif;font-size:clamp(2rem,5vw,4.5rem);font-weight:700;letter-spacing:1px}.unit{font:italic 1.05rem "Comic Sans MS",cursive;color:#583c60;margin-top:3px}
 .timepart{min-width:65px}.music{margin:24px auto 25px;background:#d7b8e6;border:1px solid #bd96d0;border-radius:18px;padding:12px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 4px 10px var(--shadow)}
@@ -32,22 +31,22 @@ input[type=file]{display:none}.scribble{font-size:clamp(1.4rem,2.5vw,2.3rem);tex
 .note{background:rgba(250,244,251,.76);padding:24px 20px 26px 38px;box-shadow:0 7px 16px var(--shadow);transform:rotate(2deg);position:relative;border-left:18px dotted #c5a9d2;min-height:450px}
 .note:before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:repeating-linear-gradient(to bottom,transparent 0 32px,#b99bc8 33px 35px)}
 .note h2{font-size:1.5rem;font-weight:500;margin:0 0 14px}.note p{font-size:clamp(1rem,1.45vw,1.25rem);line-height:1.5;margin:0 0 15px}
-.note textarea{width:100%;min-height:210px;resize:vertical;border:0;outline:0;background:repeating-linear-gradient(transparent 0 29px,rgba(172,137,190,.4) 30px 31px);font:1.05rem/30px "Comic Sans MS","Segoe Print",cursive;color:var(--ink)}
+.letter{min-height:210px;white-space:pre-wrap;font-size:1.05rem;line-height:1.8;background:repeating-linear-gradient(transparent 0 29px,rgba(172,137,190,.4) 30px 31px);margin:0}
 .signature{text-align:right;color:#82448f;font-size:1.25rem;margin-top:12px}
 .bottom-note{text-align:center;font-size:clamp(1.2rem,2.2vw,1.8rem);margin:28px 0 0;transform:rotate(-3deg)}
 .floating{position:fixed;z-index:5;pointer-events:none;animation:floatUp 3.4s ease-out forwards;color:#8b4c9d;text-shadow:0 2px 4px #fff;font-size:25px}
 @keyframes floatUp{0%{transform:translateY(0) scale(.6) rotate(0);opacity:0}15%{opacity:1}100%{transform:translateY(-75vh) scale(1.4) rotate(35deg);opacity:0}}
 .decor{position:fixed;color:#9865a8;opacity:.5;cursor:pointer;z-index:1;user-select:none}.d1{left:1%;bottom:9%;font-size:4rem}.d2{right:2%;top:15%;font-size:3rem}.d3{right:4%;bottom:8%;font-size:4rem}
-@media(max-width:950px){.layout{grid-template-columns:minmax(190px,.85fr) minmax(320px,1.4fr)}.note{grid-column:1/-1;min-height:0}.note textarea{min-height:150px}.top-love{position:static;text-align:center;border:0;margin:0 0 8px}.left{padding-top:0}}
+@media(max-width:950px){.layout{grid-template-columns:minmax(190px,.85fr) minmax(320px,1.4fr)}.note{grid-column:1/-1;min-height:0}.letter{min-height:150px}.top-love{position:static;text-align:center;border:0;margin:0 0 8px}.left{padding-top:0}}
 @media(max-width:620px){.page{padding:18px 14px 30px}h1{margin-top:4px}.layout{display:flex;flex-direction:column}.center{order:0;width:100%}.left{order:1;width:100%;max-width:400px;margin:auto}.note{order:2;width:100%;transform:none}.polaroid{max-width:330px;margin:8px auto 24px}.photo-area{height:280px}.gallery{grid-template-columns:repeat(2,1fr)}.mini-photo{height:125px}.music{padding:10px}.digits{font-size:2.2rem}.timer-paper{padding:22px 8px}.note{padding-right:14px}.bottom-note{margin-top:24px}}
 </style>
 </head>
 <body>
 <div class="decor d1" onclick="burst(event)">♥</div><div class="decor d2" onclick="burst(event)">♡</div><div class="decor d3" onclick="burst(event)">♥</div>
 <main class="page">
-  <div class="top-love">Eu te amo <span class="heart">♡</span></div>
+  <div class="top-love">Eu te amo, nós pra sempre <span class="heart">♡</span></div>
   <h1>Nós <span class="heart">♡</span></h1>
-  <div class="subtitle">e pra sempre... <span class="heart">♡</span></div>
+  <div class="subtitle">Eu te amo, meu amor <span class="heart">♡</span></div>
   <section class="layout">
     <aside class="left">
       <div class="polaroid">
@@ -57,7 +56,7 @@ input[type=file]{display:none}.scribble{font-size:clamp(1.4rem,2.5vw,2.3rem);tex
     </aside>
     <section class="center">
       <div class="timer-paper">
-        <p class="timer-label">Tempo que estamos juntos:</p>
+        <p class="timer-label">Tempo que eu te amo:</p>
         <div class="digits">
           <div class="timepart"><div id="days">0</div><div class="unit">Dias</div></div>
           <div class="timepart"><div id="hours">00</div><div class="unit">Horas</div></div>
@@ -67,16 +66,16 @@ input[type=file]{display:none}.scribble{font-size:clamp(1.4rem,2.5vw,2.3rem);tex
       </div>
       <div class="music">
         <button class="play" id="musicButton" aria-label="Abrir música">▶</button>
-        <div class="music-copy"><strong>Adrenalina — Luan Santana <span class="heart">♡</span></strong><span>Nossa música</span></div>
+        <div class="music-copy"><strong>Adrenalina — Luan Santana <span class="heart">♡</span></strong></div>
         <a href="https://www.youtube.com/watch?v=Q6il-RnaZuU" target="_blank" rel="noopener">Abrir ↗</a>
       </div>
-      <div class="photos-title">Nossas fotos <span class="heart">♡</span></div>
+      <div class="photos-title">Nossos momentos <span class="heart">♡</span></div>
       <div class="gallery" id="gallery"></div>
     </section>
     <aside class="note">
       <h2>Minha Luysa, <span class="heart">♡</span></h2>
-      <p>Escreva aqui sua própria carta...</p>
-      <textarea aria-label="Sua carta de amor" placeholder="Digite aqui sua declaração para a Luysa..."></textarea>
+      <p>Minha carta para você...</p>
+      <div class="letter">Fiz esse site com muito carinho e com alguns momentos nossos, meu amor. Tentei transformar um pouquinho do meu amor por você em algo que podemos guardar pra sempre. Queria fazer algo diferente. Talvez eu não seja o melhor programador KKKKKKKKKK, mas pode ter certeza de que tentei. Te amo muito, minha bebezinha linda, você é o amor da minha vida.</div>
       <div class="signature">Com amor, seu namorado <span class="heart">♡</span></div>
     </aside>
   </section>
@@ -98,12 +97,12 @@ function loadPhoto(input,areaId){
  img.src=URL.createObjectURL(file);area.classList.add("has-image");
 }
 const gallery=document.getElementById("gallery");
-const galleryPhotos = ["fotos/foto-1.jpeg","fotos/foto-2.jpeg","fotos/foto-3.jpeg","fotos/foto-4.jpeg",null,null];
+const galleryPhotos = ["fotos/foto-1.jpeg","fotos/foto-2.jpeg","fotos/foto-3.jpeg","fotos/foto-4.jpeg","fotos/foto-5.jpeg","fotos/foto-6.jpeg"];
 for(let i=1;i<=6;i++){
  const card=document.createElement("div");card.className="mini";
- const areaId="miniArea"+i, photo=galleryPhotos[i-1];
- card.innerHTML=`<div class="mini-photo ${photo ? "has-image" : ""}" id="${areaId}"><span>Foto ${i}</span><img ${photo ? `src="${photo}"` : ""} alt="Foto ${i}"></div><label class="upload">Adicionar foto<input type="file" accept="image/*"></label>`;
- const input=card.querySelector("input");input.addEventListener("change",()=>loadPhoto(input,areaId));gallery.appendChild(card);
+ const photo=galleryPhotos[i-1];
+ card.innerHTML=`<div class="mini-photo ${photo ? "has-image" : ""}"><span>Foto ${i}</span><img ${photo ? `src="${photo}"` : ""} alt="Foto ${i}"></div>`;
+ gallery.appendChild(card);
 }
 document.getElementById("musicButton").addEventListener("click",()=>window.open("https://www.youtube.com/watch?v=Q6il-RnaZuU","_blank","noopener"));
 function burst(e){
